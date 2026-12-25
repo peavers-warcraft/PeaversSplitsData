@@ -3,7 +3,7 @@ name: Cleanup Old Releases
 on:
   workflow_dispatch:
   schedule:
-    - cron: '0 2 * * *'
+    - cron: '20 2 * * *'
 
 permissions:
   id-token: write
